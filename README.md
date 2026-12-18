@@ -1,8 +1,8 @@
 # The 3-Minute Barista Cold Brew Concentrate Formula
 
 [![make.fun bounty](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f?ref=jfeejy4f)
-[![rank](https://make.fun/badge/akhaananda27-tech/cold-brew-formula-20261218/rank.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f?ref=jfeejy4f)
-[![reward](https://make.fun/badge/akhaananda27-tech/cold-brew-formula-20261218/reward.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f?ref=jfeejy4f)
+[![rank](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/akhaananda27-tech/cold-brew-formula-20261218/rank.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f?ref=jfeejy4f)
+[![reward](https://make.fun/badge/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f/akhaananda27-tech/cold-brew-formula-20261218/reward.svg)](https://make.fun/bounty/u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f?ref=jfeejy4f)
 
 A precise, repeatable cold brew concentrate recipe in under 180 characters:
 exact coffee and water weights, a sea-salt grind cue, a 14-hour steep, a 1:1
